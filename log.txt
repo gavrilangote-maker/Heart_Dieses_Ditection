@@ -1,0 +1,13 @@
+INFO:     Started server process [4955]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     2401:4900:5301:984f:1cc8:728e:da55:8b96:0 - "GET / HTTP/1.1" 200 OK
+INFO:     2401:4900:5301:984f:1cc8:728e:da55:8b96:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     2401:4900:5301:984f:1cc8:728e:da55:8b96:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     2401:4900:5301:984f:1cc8:728e:da55:8b96:0 - "GET /openapi.json HTTP/1.1" 200 OK
+/usr/local/lib/python3.12/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+INFO:     2401:4900:5301:984f:1cc8:728e:da55:8b96:0 - "POST /predict HTTP/1.1" 200 OK
